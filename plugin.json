@@ -1,0 +1,43 @@
+{
+	"developer": "官方插件开发者",
+	"version": "0.0.3",
+	"main_go_file": "main.go",
+	"plugin_name": "sql小助手",
+	"backend_debug": true,
+	"frontend_debug": false,
+	"plugin_alias": "ev-sql-manager",
+	"frontend_routes": [
+		{
+			"path": "mysql-metrics",
+			"name": "mysql-metrics",
+			"meta": {
+				"title": "MySQL监控",
+				"icon": "el-icon-monitor",
+				"hidden": false,
+				"service": false
+			}
+		},
+		{
+			"path": "sql-panel",
+			"name": "sql-panel",
+			"meta": {
+				"title": "SQL执行面板",
+				"icon": "el-icon-edit",
+				"hidden": false,
+				"service": false
+			}
+		},
+		{
+			"path": "sql_query",
+			"name": "sql_query",
+			"meta": {
+				"title": "可视化查询",
+				"icon": "el-icon-search",
+				"hidden": false,
+				"service": false
+			}
+		}
+	],
+	"frontend_dev_port": 7001,
+	"frontend_2c": false
+}
